@@ -1,0 +1,6 @@
+{
+  "name": "TNYNYT",
+  "description": "Ad-free NYT Games clone featuring Wordle and Connections with interactive drag-to-swap grid tiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
